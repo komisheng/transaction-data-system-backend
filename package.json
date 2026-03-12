@@ -1,0 +1,23 @@
+{
+  "name": "transaction-data-system-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/komisheng/transaction-data-system-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/komisheng/transaction-data-system-backend/issues"
+  },
+  "homepage": "https://github.com/komisheng/transaction-data-system-backend#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.4.0"
+  }
+}
